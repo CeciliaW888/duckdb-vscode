@@ -6,6 +6,11 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## Unreleased
 
+## [0.0.28] - 2026-12-21
+
+### Changed
+- **DuckDB 2.0 support.** Upgraded the embedded engine from `@duckdb/node-api` 1.5.3 to 2.0.1. Database files created by DuckDB 2.0+ (storage format v2.0.0, the 2.0 default) can now be opened and attached; previously they failed with "Trying to read a database file with version number … but we can only read versions between 64 and 68". Files in the 1.x storage format still open as before.
+
 ## [0.0.27] - 2026-05-31
 
 ### Changed
