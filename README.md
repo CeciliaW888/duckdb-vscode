@@ -2,7 +2,7 @@
 
 > **About this repo:** this is a copy of [ChuckJonas/duckdb-vscode](https://github.com/ChuckJonas/duckdb-vscode) (MIT), with the embedded engine upgraded to **DuckDB 2.0.1** so it can open database files written in the DuckDB 2.0 storage format. The published Marketplace version (0.0.27, DuckDB 1.5.x) fails on those files with *"Trying to read a database file with version number … but we can only read versions between 64 and 68"*. All credit for the extension goes to Chuck Jonas. See [CHANGELOG.md](CHANGELOG.md) for the change.
 >
-> **Install:** build with `npm ci && npx @vscode/vsce package --target <win32-x64|darwin-arm64|darwin-x64|linux-x64>`, then in VS Code use Extensions → ⋯ → *Install from VSIX…*
+> **Install:** download the `.vsix` for your machine from the [latest release](https://github.com/CeciliaW888/duckdb-vscode/releases/latest) (`win32-x64` = Windows, `darwin-arm64` = Apple Silicon Mac, `darwin-x64` = Intel Mac), then in VS Code use Extensions → ⋯ → *Install from VSIX…* (uninstall the Marketplace version first). To build it yourself instead: `npm ci && npx @vscode/vsce package --target <win32-x64|darwin-arm64|darwin-x64|linux-x64>`.
 
 [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/chuckjonas.duckdb?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=chuckjonas.duckdb)
 [![Open VSX](https://img.shields.io/open-vsx/v/chuckjonas/duckdb?label=Open%20VSX)](https://open-vsx.org/extension/chuckjonas/duckdb)
